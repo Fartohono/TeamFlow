@@ -127,6 +127,9 @@
 .role-tags li:nth-child(3) {
   color: var(--design);
 }
+.role-tags li {
+  font-weight: 600;
+}
 summary {
   color: rgb(53, 51, 0);
   font-size: 20px;
@@ -140,4 +143,40 @@ ol li:nth-child(1) {
 }
 ol li:nth-child(3) {
   color: var(--design);
+}
+.card-tasks:nth-child(2) {
+  color: var(--development);
+}
+.card-tasks:nth-child(1) {
+  color: var(--development);
+}
+.card-tasks:nth-child(3) {
+  color: var(--design);
+}
+.card-tasks:nth-child(4) {
+  color: var(--quality);
+}
+ol li {
+  font-weight: 600;
+}
+.card-tasks {
+  font-weight: 600;
+}
+.card-solution:nth-child(2) {
+  color: var(--development);
+}
+.card-solution:nth-child(1) {
+  color: var(--quality);
+}
+.card-solution:nth-child(3) {
+  color: var(--design);
+}
+.card-solution:nth-child(4) {
+  color: var(--development);
+}
+.card-solution:nth-child(5) {
+  color: var(--quality);
+}
+.card-solution {
+  font-weight: 600;
 }
